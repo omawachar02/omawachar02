@@ -60,7 +60,17 @@ I'm a passionate developer from **Maharashtra, India**, interested in building m
 ---
 
 # 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/omawachar02) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr___op__02) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/OM AWACHAR) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@SAFARNAMACenematics)
+## 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/omawachar02"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
+
+<a href="https://linkedin.com/in/om-awachar-b12418296/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a>
+
+</p>
+
+ [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr___op__02)  [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@SAFARNAMACenematics)
 
 ## 🚀 Featured Projects
 
@@ -91,9 +101,9 @@ Tech: React.js • JavaScript • CSS • API • LocalStorage • Vite
 **Tech:** React.js • JavaScript • API
 
 ### 🌐 Personal Portfolio
-
-A personal portfolio website showcasing my skills, projects and development journey.
-<a href="https://omawachar.netlify.app/">Portfolio</a> 
+<button><a href="https://omawachar.netlify.app/">Portfolio</a></button>
+<br>
+A personal portfolio website showcasing my skills, projects and development journey. 
 
 **Tech:** HTML • CSS • JavaScript • Next.js • ChatGpt
 
@@ -141,17 +151,6 @@ AI + Full Stack Projects
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=omawachar02\&layout=compact\&theme=tokyonight)
 
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/omawachar02"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
-
-<a href="https://linkedin.com/in/om-awachar-b12418296/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a>
-
-</p>
 ---
 
 ### 💡 "Build. Learn. Improve. Repeat."
