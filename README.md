@@ -78,6 +78,7 @@ A React-based translator application using API integration.
 
 ### 🌎 Music Player
 <a href="https://musiq-palyer.netlify.app/">MUSIQ</a>
+<br>
 .A modern Spotify-inspired music player built with React.js, featuring a responsive interface and smooth music playback experience.
 
 Features:
